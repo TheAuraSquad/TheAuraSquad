@@ -1,5 +1,5 @@
 {
- "key": "e732019f",
+ "key": "8848c17d",
  "stars": 1,
  "contributions": 28,
  "repos": 4,
@@ -109,14 +109,18 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 3
  },
  "pins": [],
